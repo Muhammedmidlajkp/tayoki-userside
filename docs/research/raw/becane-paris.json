@@ -1,0 +1,32 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Becane Paris",
+ "url": "https://becaneparis.com",
+ "slug": "becane-paris",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "becane-paris-desktop.jpg",
+   "kb": 73
+  },
+  "mobile": {
+   "file": "becane-paris-mobile.jpg",
+   "kb": 93
+  }
+ },
+ "title": "B\u00e9cane",
+ "finalUrl": "https://www.becaneparis.com/",
+ "style": {
+  "headingFont": "Eurostile Becane",
+  "headingSize": "30px",
+  "bodyFont": "Eurostile Becane",
+  "loadedFonts": [
+   "Eurostile Becane"
+  ],
+  "bodyBg": "rgb(246, 246, 246)",
+  "bodyColor": "rgb(10, 10, 10)"
+ },
+ "productError": "no product link found on home page; pass --product URL",
+ "http": 200
+}

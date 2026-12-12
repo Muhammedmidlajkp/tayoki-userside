@@ -1,0 +1,37 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Daily Paper",
+ "url": "https://www.dailypaperclothing.com",
+ "slug": "daily-paper",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "daily-paper-desktop.jpg",
+   "kb": 178
+  },
+  "mobile": {
+   "file": "daily-paper-mobile.jpg",
+   "kb": 197
+  },
+  "product": {
+   "file": "daily-paper-product.jpg",
+   "kb": 71
+  }
+ },
+ "title": "Daily Paper \u2013 Daily Paper Worldwide",
+ "finalUrl": "https://dailypaperclothing.com/",
+ "style": {
+  "headingFont": "Commuters Sans",
+  "headingSize": "20px",
+  "bodyFont": "Commuters Sans",
+  "loadedFonts": [
+   "Oceanwide-Regular",
+   "Commuters Sans"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://dailypaperclothing.com/products/digital-gift-card",
+ "http": 200
+}

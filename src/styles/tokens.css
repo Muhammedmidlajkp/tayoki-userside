@@ -1,0 +1,64 @@
+/* TAYOKI design tokens — the only place colours, type and spacing are defined.
+   Direction: "Riviera Editorial" — warm-weather modernism. Contrast ratios measured (WCAG 2.2):
+   ink/paper 16.5:1 · graphite/paper 7.8:1 · graphite/bone 6.9:1 · paper/forest 10.8:1 · paper/navy 13.6:1 · paper@72%/forest 6.4:1 · coral/ink 5.1:1
+   Fonts: @font-face + preload live in src/app/layout.tsx (so URLs include the deploy base path).
+   stone/paper 3.2:1 (lines + large text only) · coral/paper 3.2:1 (non-text marks only) · logo #8B8A8A: 5.4:1 on ink, 3.0:1 on paper */
+
+
+:root {
+  /* colour */
+  --paper: #f3f0e8;
+  --bone: #e7e2d6;
+  --ink: #121212;
+  --graphite: #4a4a46;
+  --stone: #8a877f;
+  --forest: #1e3a2f;
+  --navy: #1b2438;
+  --coral: #d9614a;
+  --paper-60: rgb(243 240 232 / 0.72); /* secondary text on dark: 6.4:1 on forest, 7.7:1 on navy */
+  --line: rgb(18 18 18 / 0.14);
+  --line-strong: var(--stone);
+  --line-inverse: rgb(243 240 232 / 0.22);
+  --focus: var(--forest);
+  --focus-inverse: var(--paper);
+
+  /* type */
+  --font-display: 'Bodoni Moda', 'Didot', 'Bodoni 72', Georgia, serif;
+  --font-sans: 'Switzer', 'Helvetica Neue', Helvetica, sans-serif;
+  --fs-label: 0.75rem;      /* 12 */
+  --fs-small: 0.875rem;     /* 14 */
+  --fs-body: 1rem;          /* 16 */
+  --fs-lead: 1.1875rem;     /* 19 */
+  --fs-h4: 1.5rem;          /* 24 */
+  --fs-h3: clamp(2.5rem, 2.1rem + 1.2vw, 3rem); /* Bodoni minimum 40px */
+  --fs-h2: clamp(2.5rem, 1.6rem + 3.4vw, 4.75rem);
+  --fs-h1: clamp(3.25rem, 1.6rem + 6.6vw, 8.75rem);
+  --lh-tight: 0.92;
+  --lh-snug: 1.15;
+  --lh-body: 1.55;
+  --tracking-display: -0.025em;
+  --tracking-label: 0.12em;
+
+  /* space + layout */
+  --gutter: clamp(1.25rem, 0.6rem + 2.6vw, 3rem);
+  --gap: clamp(0.75rem, 0.5rem + 1vw, 1.25rem);
+  --section: clamp(4.5rem, 3rem + 6vw, 9rem);
+  --max: 1680px;
+  --header-h: 4.25rem;
+  --announce-h: 2.25rem;
+  --tap: 2.75rem; /* 44px minimum target */
+
+  /* motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-1: 300ms;
+  --dur-2: 550ms;
+  --dur-3: 900ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 0ms;
+    --dur-2: 0ms;
+    --dur-3: 0ms;
+  }
+}

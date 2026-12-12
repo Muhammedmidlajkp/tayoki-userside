@@ -1,0 +1,32 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "St\u00fcssy",
+ "url": "https://www.stussy.com",
+ "slug": "stussy",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "stussy-desktop.jpg",
+   "kb": 181
+  },
+  "mobile": {
+   "file": "stussy-mobile.jpg",
+   "kb": 104
+  }
+ },
+ "title": "St\u00fcssy",
+ "finalUrl": "https://www.stussy.com/",
+ "style": {
+  "headingFont": "HelveticaNeue",
+  "headingSize": "0px",
+  "bodyFont": "HelveticaNeue",
+  "loadedFonts": [
+   "HelveticaNeue"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productError": "no product link found on home page; pass --product URL",
+ "http": 200
+}

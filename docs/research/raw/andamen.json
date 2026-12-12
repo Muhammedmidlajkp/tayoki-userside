@@ -1,0 +1,38 @@
+{
+ "group": "4 Retailers and Indian brands",
+ "name": "Andamen",
+ "url": "https://andamen.com",
+ "slug": "andamen",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "andamen-desktop.jpg",
+   "kb": 194
+  },
+  "mobile": {
+   "file": "andamen-mobile.jpg",
+   "kb": 213
+  },
+  "product": {
+   "file": "andamen-product.jpg",
+   "kb": 188
+  }
+ },
+ "title": "Andamen | Winter Wave Sale - Up to 40% off",
+ "finalUrl": "https://www.andamen.com/",
+ "style": {
+  "headingFont": "Jost",
+  "headingSize": "57.75px",
+  "bodyFont": "Poppins",
+  "loadedFonts": [
+   "Poppins",
+   "Jost",
+   "andamen"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(17, 17, 17)"
+ },
+ "productUrl": "https://www.andamen.com/products/fern-green-check-linen-shirt",
+ "http": 200
+}

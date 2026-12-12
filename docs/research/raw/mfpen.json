@@ -1,0 +1,12 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Mfpen",
+ "url": "https://mfpen.dk",
+ "slug": "mfpen",
+ "status": "dropped",
+ "exit": 2,
+ "files": {},
+ "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://mfpen.dk/",
+ "blocked": true,
+ "http": 0
+}

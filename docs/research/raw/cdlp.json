@@ -1,0 +1,37 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "CDLP",
+ "url": "https://www.cdlp.com",
+ "slug": "cdlp",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "cdlp-desktop.jpg",
+   "kb": 147
+  },
+  "mobile": {
+   "file": "cdlp-mobile.jpg",
+   "kb": 220
+  },
+  "product": {
+   "file": "cdlp-product.jpg",
+   "kb": 75
+  }
+ },
+ "title": "CDLP \u2013 Elevated Essentials | Official Online Store",
+ "finalUrl": "https://cdlp.com/",
+ "style": {
+  "headingFont": "NeueHaasUnicaPro-Regular",
+  "headingSize": "12px",
+  "bodyFont": "NeueHaasUnicaPro-Regular",
+  "loadedFonts": [
+   "NeueHaasUnicaPro-Regular",
+   "Neue Haas Unica"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://cdlp.com/products/3-mens-boxer-brief-black",
+ "http": 200
+}

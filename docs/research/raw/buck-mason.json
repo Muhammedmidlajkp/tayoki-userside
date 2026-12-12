@@ -1,0 +1,13 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Buck Mason",
+ "url": "https://www.buckmason.com",
+ "slug": "buck-mason",
+ "status": "ok",
+ "reused": true,
+ "files": [
+  "desktop",
+  "mobile",
+  "product"
+ ]
+}

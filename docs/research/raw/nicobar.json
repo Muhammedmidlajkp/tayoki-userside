@@ -1,0 +1,34 @@
+{
+ "group": "4 Retailers and Indian brands",
+ "name": "Nicobar",
+ "url": "https://www.nicobar.com",
+ "slug": "nicobar",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "nicobar-desktop.jpg",
+   "kb": 280
+  },
+  "mobile": {
+   "file": "nicobar-mobile.jpg",
+   "kb": 269
+  }
+ },
+ "title": "Nicobar | Modern, mindful, India-rooted designs",
+ "finalUrl": "https://www.nicobar.com/",
+ "style": {
+  "headingFont": "NewParisText",
+  "headingSize": "14px",
+  "bodyFont": "EuclidFlex",
+  "loadedFonts": [
+   "EuclidFlex",
+   "NewParisText",
+   "Euclid Flex"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(28, 27, 27)"
+ },
+ "productError": "no product link found on home page; pass --product URL",
+ "http": 200
+}

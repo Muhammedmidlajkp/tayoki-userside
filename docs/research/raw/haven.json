@@ -1,0 +1,36 @@
+{
+ "group": "4 Retailers and Indian brands",
+ "name": "Haven",
+ "url": "https://havenshop.com",
+ "slug": "haven",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "haven-desktop.jpg",
+   "kb": 205
+  },
+  "mobile": {
+   "file": "haven-mobile.jpg",
+   "kb": 265
+  },
+  "product": {
+   "file": "haven-product.jpg",
+   "kb": 82
+  }
+ },
+ "title": "HAVEN - Equipment for Living",
+ "finalUrl": "https://havenshop.com/",
+ "style": {
+  "headingFont": null,
+  "headingSize": null,
+  "bodyFont": "HAVEN",
+  "loadedFonts": [
+   "HAVEN"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://havenshop.com/products/haven-x-regal-desert-boot-suede-gore-tex-black-fw26",
+ "http": 200
+}

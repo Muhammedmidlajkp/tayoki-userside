@@ -1,0 +1,38 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Everlane",
+ "url": "https://www.everlane.com",
+ "slug": "everlane",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "everlane-desktop.jpg",
+   "kb": 48
+  },
+  "mobile": {
+   "file": "everlane-mobile.jpg",
+   "kb": 216
+  },
+  "product": {
+   "file": "everlane-product.jpg",
+   "kb": 49
+  }
+ },
+ "title": "Everlane",
+ "finalUrl": "https://www.everlane.com/",
+ "style": {
+  "headingFont": "Maison Neue Book",
+  "headingSize": "32px",
+  "bodyFont": "Maison Neue Book",
+  "loadedFonts": [
+   "Maison Neue Book",
+   "Maison Neue Demi",
+   "Maison Neue"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://www.everlane.com/products/womens-organic-cotton-box-cut-tee-green-lily",
+ "http": 200
+}

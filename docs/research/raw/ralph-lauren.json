@@ -1,0 +1,32 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "Ralph Lauren",
+ "url": "https://www.ralphlauren.com",
+ "slug": "ralph-lauren",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "ralph-lauren-desktop.jpg",
+   "kb": 14
+  },
+  "mobile": {
+   "file": "ralph-lauren-mobile.jpg",
+   "kb": 25
+  }
+ },
+ "title": "Access to this page has been denied",
+ "finalUrl": "https://www.ralphlauren.com/",
+ "style": {
+  "headingFont": null,
+  "headingSize": null,
+  "bodyFont": "Times",
+  "loadedFonts": [
+   "Roboto"
+  ],
+  "bodyBg": "rgb(250, 251, 252)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productError": "no product link found on home page; pass --product URL",
+ "http": 307
+}

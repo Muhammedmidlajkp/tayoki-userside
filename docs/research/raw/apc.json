@@ -1,0 +1,36 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "A.P.C.",
+ "url": "https://www.apc.fr",
+ "slug": "apc",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "apc-desktop.jpg",
+   "kb": 144
+  },
+  "mobile": {
+   "file": "apc-mobile.jpg",
+   "kb": 152
+  },
+  "product": {
+   "file": "apc-product.jpg",
+   "kb": 79
+  }
+ },
+ "title": "A.P.C. Paris | Boutique officielle | A.P.C.",
+ "finalUrl": "https://www.apc.fr/",
+ "style": {
+  "headingFont": "helvetica-neue-lt-pro",
+  "headingSize": "28px",
+  "bodyFont": "helvetica-neue-lt-pro",
+  "loadedFonts": [
+   "helvetica-neue-lt-pro"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(28, 28, 28)"
+ },
+ "productUrl": "https://www.apc.fr/products/pull-en-laine-pik-wvbfc-f23539",
+ "http": 200
+}

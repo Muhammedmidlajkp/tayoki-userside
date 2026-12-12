@@ -1,0 +1,12 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "Celine",
+ "url": "https://www.celine.com",
+ "slug": "celine",
+ "status": "dropped",
+ "exit": 2,
+ "files": {},
+ "title": "Access Denied",
+ "blocked": true,
+ "http": 403
+}

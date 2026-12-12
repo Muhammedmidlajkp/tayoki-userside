@@ -1,0 +1,36 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Carhartt WIP",
+ "url": "https://www.carhartt-wip.com",
+ "slug": "carhartt-wip",
+ "files": {
+  "desktop": {
+   "file": "carhartt-wip-desktop.jpg",
+   "kb": 164
+  },
+  "mobile": {
+   "file": "carhartt-wip-mobile.jpg",
+   "kb": 134
+  },
+  "product": {
+   "file": "carhartt-wip-product.jpg",
+   "kb": 92
+  }
+ },
+ "status": "ok",
+ "title": "Official Carhartt WIP Store UK",
+ "finalUrl": "https://www.carhartt-wip.com/en-gb",
+ "style": {
+  "headingFont": "fontMonumentGrotesk",
+  "headingSize": "16px",
+  "bodyFont": "fontMonumentGrotesk",
+  "loadedFonts": [
+   "fontMonumentGrotesk"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://www.carhartt-wip.com/en-gb/p/palace-hoodie-palace-liberica-stone-washed-916",
+ "http": 200,
+ "exit": 0
+}

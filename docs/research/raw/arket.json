@@ -1,0 +1,12 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Arket",
+ "url": "https://www.arket.com",
+ "slug": "arket",
+ "status": "dropped",
+ "exit": 2,
+ "files": {},
+ "title": "Access Denied",
+ "blocked": true,
+ "http": 403
+}

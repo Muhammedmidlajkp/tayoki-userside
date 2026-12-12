@@ -1,0 +1,36 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Palace",
+ "url": "https://shop.palaceskateboards.com",
+ "slug": "palace",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "palace-desktop.jpg",
+   "kb": 156
+  },
+  "mobile": {
+   "file": "palace-mobile.jpg",
+   "kb": 181
+  },
+  "product": {
+   "file": "palace-product.jpg",
+   "kb": 82
+  }
+ },
+ "title": "ALL | PALACE SKATEBOARDS",
+ "finalUrl": "https://palaceskateboards.com/collections/all",
+ "style": {
+  "headingFont": "Neue Helvetica W01",
+  "headingSize": "10px",
+  "bodyFont": "Neue Helvetica W01",
+  "loadedFonts": [
+   "Neue Helvetica W01"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://palaceskateboards.com/products/i6pvg9boz8wv",
+ "http": 200
+}

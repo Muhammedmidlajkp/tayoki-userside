@@ -1,0 +1,37 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Represent",
+ "url": "https://representclo.com",
+ "slug": "represent",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "represent-desktop.jpg",
+   "kb": 38
+  },
+  "mobile": {
+   "file": "represent-mobile.jpg",
+   "kb": 43
+  },
+  "product": {
+   "file": "represent-product.jpg",
+   "kb": 30
+  }
+ },
+ "title": "Luxury British Streetwear | Official US Store\u00ae | REPRESENT",
+ "finalUrl": "https://representclo.com/",
+ "style": {
+  "headingFont": "STKBureau",
+  "headingSize": "12px",
+  "bodyFont": "STKBureau",
+  "loadedFonts": [
+   "STKBureau",
+   "Inter"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://representclo.com/products/gift-card",
+ "http": 200
+}

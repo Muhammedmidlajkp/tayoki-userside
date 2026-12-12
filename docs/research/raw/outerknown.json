@@ -1,0 +1,38 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Outerknown",
+ "url": "https://www.outerknown.com",
+ "slug": "outerknown",
+ "files": {
+  "desktop": {
+   "file": "outerknown-desktop.jpg",
+   "kb": 237
+  },
+  "mobile": {
+   "file": "outerknown-mobile.jpg",
+   "kb": 262
+  },
+  "product": {
+   "file": "outerknown-product.jpg",
+   "kb": 161
+  }
+ },
+ "status": "ok",
+ "title": "Outerknown | Born In The Ocean To Feel Better Everywhere",
+ "finalUrl": "https://www.outerknown.com/",
+ "style": {
+  "headingFont": "FKT Rag",
+  "headingSize": "32px",
+  "bodyFont": "Univers LT Pro",
+  "loadedFonts": [
+   "FKT Rag",
+   "Univers LT Pro",
+   "Univers Condensed"
+  ],
+  "bodyBg": "rgb(246, 245, 241)",
+  "bodyColor": "rgb(44, 44, 44)"
+ },
+ "productUrl": "https://www.outerknown.com/products/hightide-crew-heather-beachwood",
+ "http": 200,
+ "exit": 0
+}

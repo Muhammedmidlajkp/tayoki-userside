@@ -1,0 +1,39 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "Frescobol Carioca",
+ "url": "https://www.frescobolcarioca.com",
+ "slug": "frescobol-carioca",
+ "files": {
+  "desktop": {
+   "file": "frescobol-carioca-desktop.jpg",
+   "kb": 189
+  },
+  "mobile": {
+   "file": "frescobol-carioca-mobile.jpg",
+   "kb": 178
+  },
+  "product": {
+   "file": "frescobol-carioca-product.jpg",
+   "kb": 73
+  }
+ },
+ "status": "ok",
+ "title": "Frescobol Carioca: Designer Swimwear, Beach Bats & Clothing",
+ "finalUrl": "https://www.frescobolcarioca.com/",
+ "style": {
+  "headingFont": "Nimbus Roman D CY",
+  "headingSize": "26px",
+  "bodyFont": "Helvetica Neue",
+  "loadedFonts": [
+   "Helvetica Neue",
+   "Nimbus Roman D CY",
+   "Croissant Suisse",
+   "Croissant Suisse Mono"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://www.frescobolcarioca.com/products/fabio-flip-flops-charcoal",
+ "http": 200,
+ "exit": 0
+}

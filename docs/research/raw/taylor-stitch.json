@@ -1,0 +1,41 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Taylor Stitch",
+ "url": "https://www.taylorstitch.com",
+ "slug": "taylor-stitch",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "taylor-stitch-desktop.jpg",
+   "kb": 182
+  },
+  "mobile": {
+   "file": "taylor-stitch-mobile.jpg",
+   "kb": 211
+  },
+  "product": {
+   "file": "taylor-stitch-product.jpg",
+   "kb": 71
+  }
+ },
+ "title": "Classic Men\u2019s Clothing | Taylor Stitch",
+ "finalUrl": "https://www.taylorstitch.com/",
+ "style": {
+  "headingFont": "Orbikular Roman",
+  "headingSize": "42px",
+  "bodyFont": "National 2",
+  "loadedFonts": [
+   "Orbikular Roman",
+   "National 2",
+   "IBM Plex Mono",
+   "National-Medium",
+   "National-Regular",
+   "Orbikular"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(54, 54, 54)"
+ },
+ "productUrl": "https://www.taylorstitch.com/products/gift-certificate",
+ "http": 200
+}

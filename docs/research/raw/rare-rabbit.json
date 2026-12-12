@@ -1,0 +1,12 @@
+{
+ "group": "4 Retailers and Indian brands",
+ "name": "Rare Rabbit",
+ "url": "https://thehouseofrare.com",
+ "slug": "rare-rabbit",
+ "status": "ok",
+ "reused": true,
+ "files": [
+  "desktop",
+  "mobile"
+ ]
+}

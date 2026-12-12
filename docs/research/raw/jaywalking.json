@@ -1,0 +1,37 @@
+{
+ "group": "4 Retailers and Indian brands",
+ "name": "Jaywalking",
+ "url": "https://www.jaywalking.in",
+ "slug": "jaywalking",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "jaywalking-desktop.jpg",
+   "kb": 154
+  },
+  "mobile": {
+   "file": "jaywalking-mobile.jpg",
+   "kb": 182
+  },
+  "product": {
+   "file": "jaywalking-product.jpg",
+   "kb": 70
+  }
+ },
+ "title": "Jaywalking \u2013 JAYWALKING",
+ "finalUrl": "https://www.jaywalking.in/",
+ "style": {
+  "headingFont": null,
+  "headingSize": null,
+  "bodyFont": "Work Sans",
+  "loadedFonts": [
+   "Montserrat",
+   "Work Sans"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://www.jaywalking.in/products/applique-rip-off-sweatshirt-in-grey",
+ "http": 200
+}

@@ -1,0 +1,13 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Wales Bonner",
+ "url": "https://walesbonner.net",
+ "slug": "wales-bonner",
+ "status": "ok",
+ "reused": true,
+ "files": [
+  "desktop",
+  "mobile",
+  "product"
+ ]
+}

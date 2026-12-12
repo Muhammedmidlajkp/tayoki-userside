@@ -1,0 +1,37 @@
+{
+ "group": "5 Award-recognised",
+ "name": "Our Place",
+ "url": "https://fromourplace.com",
+ "slug": "our-place",
+ "status": 200,
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "our-place-desktop.jpg",
+   "kb": 121
+  },
+  "mobile": {
+   "file": "our-place-mobile.jpg",
+   "kb": 139
+  },
+  "product": {
+   "file": "our-place-product.jpg",
+   "kb": 108
+  }
+ },
+ "title": "Our Place | The Best Non-Toxic Cookware & Kitchen Essentials",
+ "finalUrl": "https://fromourplace.com/",
+ "style": {
+  "headingFont": "Chelt",
+  "headingSize": "60px",
+  "bodyFont": "Plaid-XS-Web",
+  "loadedFonts": [
+   "Chelt",
+   "Calibre",
+   "Plaid-XS-Web"
+  ],
+  "bodyBg": "rgb(252, 250, 246)",
+  "bodyColor": "rgb(53, 49, 46)"
+ },
+ "productUrl": "https://fromourplace.com/products/titanium-pro-always-pan-duo"
+}

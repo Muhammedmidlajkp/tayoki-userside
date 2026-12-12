@@ -1,0 +1,14 @@
+# Redesign changelog
+
+## 13 Dec 2026, Phase 0
+- Added redesign kit (brief, logo, raw photos, legacy/extracted).
+- Moved old index.html and its assets into legacy/.
+- Added docs/before screenshots, docs/audit.md, docs/PLAN.md, docs/PROGRESS.md.
+
+## 13 Dec 2026, Phases 1–6
+- Research: batch capture tool (`tools/research/`), 174 candidates, 108 usable references analysed by 11 agents; synthesis + moodboard.
+- Photos: 10 real photos cleaned onto bone 4:5 with Apple Vision masks (garment pixels unchanged), knit close-ups cropped from originals; 09 withheld.
+- Direction A locked; tokens in `src/styles/tokens.css`; Bodoni Moda + Switzer self-hosted and preloaded.
+- Next.js 16 static store: home, shop (filters, sort, grid toggle, mobile sheet), 4 collections, 4 product pages (swatches in URL, size guide, sticky buy bar, JSON-LD), bag drawer, 3-step checkout (demo payment), confirmation, wishlist, search, content pages, 404, sitemap, robots.
+- Fixed: mobile overflow, drawer focus effect re-running on each keystroke, bag wiped on reload, nav current state, heading order, logo tap target, accessible names.
+- QA: e2e 26/26; Lighthouse mobile perf 91–93, a11y/BP/SEO 100; desktop 100 across the board.

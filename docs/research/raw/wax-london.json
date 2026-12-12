@@ -1,0 +1,12 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Wax London",
+ "url": "https://www.waxlondon.com",
+ "slug": "wax-london",
+ "status": "dropped",
+ "exit": 2,
+ "files": {},
+ "error": "page.goto: Timeout 45000ms exceeded.",
+ "blocked": true,
+ "http": 0
+}

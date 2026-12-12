@@ -1,0 +1,36 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Andersson Bell",
+ "url": "https://anderssonbell.com",
+ "slug": "andersson-bell",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "andersson-bell-desktop.jpg",
+   "kb": 242
+  },
+  "mobile": {
+   "file": "andersson-bell-mobile.jpg",
+   "kb": 261
+  },
+  "product": {
+   "file": "andersson-bell-product.jpg",
+   "kb": 160
+  }
+ },
+ "title": "Andersson Bell | \uc564\ub354\uc2a8\ubca8",
+ "finalUrl": "https://anderssonbell.com/",
+ "style": {
+  "headingFont": null,
+  "headingSize": null,
+  "bodyFont": "Poppins",
+  "loadedFonts": [
+   "Poppins"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://anderssonbell.com/product/list.html?cate_no=619",
+ "http": 200
+}

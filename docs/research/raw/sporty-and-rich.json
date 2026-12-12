@@ -1,0 +1,37 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "Sporty & Rich",
+ "url": "https://sportyandrich.com",
+ "slug": "sporty-and-rich",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "sporty-and-rich-desktop.jpg",
+   "kb": 124
+  },
+  "mobile": {
+   "file": "sporty-and-rich-mobile.jpg",
+   "kb": 132
+  },
+  "product": {
+   "file": "sporty-and-rich-product.jpg",
+   "kb": 61
+  }
+ },
+ "title": "Sporty & Rich | Official Website",
+ "finalUrl": "https://sportyandrich.com/",
+ "style": {
+  "headingFont": "Jost",
+  "headingSize": "35px",
+  "bodyFont": "Jost",
+  "loadedFonts": [
+   "Jost",
+   "FuturTBoo"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://sportyandrich.com/products/maeve-vendome-script-hat-chocolate-fw26-equestrian?origin=Search+Cross+sells",
+ "http": 200
+}

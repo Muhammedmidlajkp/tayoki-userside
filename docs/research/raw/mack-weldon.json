@@ -1,0 +1,39 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Mack Weldon",
+ "url": "https://mackweldon.com",
+ "slug": "mack-weldon",
+ "files": {
+  "desktop": {
+   "file": "mack-weldon-desktop.jpg",
+   "kb": 241
+  },
+  "mobile": {
+   "file": "mack-weldon-mobile.jpg",
+   "kb": 228
+  },
+  "product": {
+   "file": "mack-weldon-product.jpg",
+   "kb": 113
+  }
+ },
+ "status": "ok",
+ "title": "Mack Weldon | Elevated clothing to look and feel your best",
+ "finalUrl": "https://mackweldon.com/",
+ "style": {
+  "headingFont": "National2Condensed",
+  "headingSize": "72px",
+  "bodyFont": "UntitledSans",
+  "loadedFonts": [
+   "National2Condensed",
+   "UntitledSans",
+   "National_2_Condensed-Medium2",
+   "Untitled_Sans_Medium2"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 18, 55)"
+ },
+ "productUrl": "https://mackweldon.com/products/ace-blazer",
+ "http": 200,
+ "exit": 0
+}

@@ -1,0 +1,37 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Officine Générale",
+ "url": "https://www.officinegenerale.com",
+ "slug": "officine-generale",
+ "files": {
+  "desktop": {
+   "file": "officine-generale-desktop.jpg",
+   "kb": 183
+  },
+  "mobile": {
+   "file": "officine-generale-mobile.jpg",
+   "kb": 200
+  },
+  "product": {
+   "file": "officine-generale-product.jpg",
+   "kb": 74
+  }
+ },
+ "status": "ok",
+ "title": "Officine Générale – Officine Générale",
+ "finalUrl": "https://www.officinegenerale.com/",
+ "style": {
+  "headingFont": "Calibre",
+  "headingSize": "40px",
+  "bodyFont": "Calibre",
+  "loadedFonts": [
+   "Calibre",
+   "Founders Grotesk Mono"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(29, 31, 42)"
+ },
+ "productUrl": "https://www.officinegenerale.com/products/liam-jacket-100-goat-suede-faded-black",
+ "http": 200,
+ "exit": 0
+}

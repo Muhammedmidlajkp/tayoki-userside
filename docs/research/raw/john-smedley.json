@@ -1,0 +1,33 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "John Smedley",
+ "url": "https://www.johnsmedley.com",
+ "slug": "john-smedley",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "john-smedley-desktop.jpg",
+   "kb": 68
+  },
+  "mobile": {
+   "file": "john-smedley-mobile.jpg",
+   "kb": 145
+  }
+ },
+ "title": "John Smedley Official Store | The Worlds Finest Knitwear | John Smedley",
+ "finalUrl": "https://www.johnsmedley.com/uk/",
+ "style": {
+  "headingFont": "plantin",
+  "headingSize": "24px",
+  "bodyFont": "Untitled Sans",
+  "loadedFonts": [
+   "plantin",
+   "Untitled Sans"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(51, 51, 51)"
+ },
+ "productError": "no product link found on home page; pass --product URL",
+ "http": 200
+}

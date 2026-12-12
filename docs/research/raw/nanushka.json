@@ -1,0 +1,32 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "Nanushka",
+ "url": "https://www.nanushka.com",
+ "slug": "nanushka",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "nanushka-desktop.jpg",
+   "kb": 24
+  },
+  "mobile": {
+   "file": "nanushka-mobile.jpg",
+   "kb": 43
+  }
+ },
+ "title": "Nanushka",
+ "finalUrl": "https://nanushka.com/",
+ "style": {
+  "headingFont": null,
+  "headingSize": null,
+  "bodyFont": "Times",
+  "loadedFonts": [
+   "Roboto"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productError": "no product link found on home page; pass --product URL",
+ "http": 200
+}

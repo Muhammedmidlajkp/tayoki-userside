@@ -1,0 +1,13 @@
+{
+ "group": "4 Retailers and Indian brands",
+ "name": "The Souled Store",
+ "url": "https://www.thesouledstore.com",
+ "slug": "the-souled-store",
+ "status": "ok",
+ "reused": true,
+ "files": [
+  "desktop",
+  "mobile",
+  "product"
+ ]
+}

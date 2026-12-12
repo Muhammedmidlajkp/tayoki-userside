@@ -1,0 +1,37 @@
+{
+ "group": "5 Award-recognised",
+ "name": "Nudie Jeans",
+ "url": "https://www.nudiejeans.com",
+ "slug": "nudie-jeans",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "nudie-jeans-desktop.jpg",
+   "kb": 191
+  },
+  "mobile": {
+   "file": "nudie-jeans-mobile.jpg",
+   "kb": 242
+  },
+  "product": {
+   "file": "nudie-jeans-product.jpg",
+   "kb": 78
+  }
+ },
+ "title": "Nudie Jeans | Create Tomorrow's Vintage",
+ "finalUrl": "https://www.nudiejeans.com/en-SE",
+ "style": {
+  "headingFont": "neueHaasUnicaLight",
+  "headingSize": "14px",
+  "bodyFont": "neueHaasUnicaLight",
+  "loadedFonts": [
+   "nudieJeansHeadline",
+   "neueHaasUnicaLight"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(34, 34, 34)"
+ },
+ "productUrl": "https://www.nudiejeans.com/en-SE/product/flare-glenn-dust-streak",
+ "http": 200
+}

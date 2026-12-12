@@ -1,0 +1,40 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "Peregrine",
+ "url": "https://www.peregrineclothing.co.uk",
+ "slug": "peregrine",
+ "files": {
+  "desktop": {
+   "file": "peregrine-desktop.jpg",
+   "kb": 212
+  },
+  "mobile": {
+   "file": "peregrine-mobile.jpg",
+   "kb": 160
+  },
+  "product": {
+   "file": "peregrine-product.jpg",
+   "kb": 104
+  }
+ },
+ "status": "ok",
+ "title": "PEREGRINE | Clothing designed in the UK since 1796 – Peregrine Clothing",
+ "finalUrl": "https://www.peregrineclothing.co.uk/",
+ "style": {
+  "headingFont": "RadioGrotesk",
+  "headingSize": "144.96px",
+  "bodyFont": "NiceMicro",
+  "loadedFonts": [
+   "RadioGrotesk",
+   "NiceMicro",
+   "PitchSans",
+   "Caveat",
+   "Poppins-Klaviyo-Hosted"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(25, 23, 16)"
+ },
+ "productUrl": "https://www.peregrineclothing.co.uk/products/bexley-jacket?colour=Mustard",
+ "http": 200,
+ "exit": 0
+}

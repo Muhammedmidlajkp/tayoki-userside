@@ -1,0 +1,39 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "Orlebar Brown",
+ "url": "https://www.orlebarbrown.com",
+ "slug": "orlebar-brown",
+ "files": {
+  "desktop": {
+   "file": "orlebar-brown-desktop.jpg",
+   "kb": 197
+  },
+  "mobile": {
+   "file": "orlebar-brown-mobile.jpg",
+   "kb": 259
+  },
+  "product": {
+   "file": "orlebar-brown-product.jpg",
+   "kb": 129
+  }
+ },
+ "status": "ok",
+ "title": "Resortwear, Swimwear, Polos, Trousers & Shirts – ORLEBAR BROWN",
+ "finalUrl": "https://orlebarbrown.com/",
+ "style": {
+  "headingFont": "Gothic-720",
+  "headingSize": "16px",
+  "bodyFont": "Gothic-720",
+  "loadedFonts": [
+   "Gothic-720",
+   "Gothic-720-Bold",
+   "GTStandard-M",
+   "yotpo-widget-font"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(19, 19, 19)"
+ },
+ "productUrl": "https://orlebarbrown.com/products/batten-crochet-white-polos-277182",
+ "http": 200,
+ "exit": 0
+}
