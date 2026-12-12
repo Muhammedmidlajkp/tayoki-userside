@@ -17,13 +17,13 @@ store with 25 statically generated pages, real URLs, a working bag, wishlist, se
 
 | Check | Target | Result |
 |---|---|---|
-| Lighthouse mobile, Performance | ≥ 90 | Home 92 · Shop 92–93 · Product 90 · Collections 91 |
+| Lighthouse mobile, Performance (live GitHub Pages) | ≥ 90 | **Home 99 · Shop 96 · Product 96** (local, uncompressed preview: 90–93) |
 | Lighthouse mobile, Accessibility / Best Practices / SEO | ≥ 95 | 100 / 100 / 100 on all four |
 | Lighthouse desktop | — | 100 / 100 / 100 / 100 on all four, LCP 0.7 s |
 | CLS | < 0.1 | 0 |
-| LCP (mobile, simulated slow 4G) | < 2.5 s | **3.2–3.6 s, not met.** Observed (unthrottled) LCP is ~60–80 ms. The simulated figure is dominated by the React/Next.js runtime (~150 KB gzipped) that every Next.js site ships; fonts, CSS and images were trimmed and tested (font-display experiment: no change). Field data on real phones should be much better; check PageSpeed Insights after a few days of traffic. |
+| LCP (mobile, simulated slow 4G, live) | < 2.5 s | **Home 1.9 s (met); Shop and Product 2.7 s (just over).** The remaining time is mostly the React/Next.js runtime that every Next.js site ships; fonts, CSS and images were already trimmed. |
 | Base64 images in HTML | none | none (one URL-encoded SVG chevron in CSS) |
-| Functional tests (`tests/e2e.mjs`) | pass | **28 / 28**: browse → filter → product → colour + size → bag → WELCOME10 → checkout validation → confirmation; free shipping after discount; bag survives reload; wishlist; search; Escape + focus return; mobile menu; 09 shows "Photo coming soon"; tap targets ≥ 44 px; no horizontal scroll 360–1920 px; desktop gallery width; sticky bar hidden on load; zero console errors |
+| Functional tests (`tests/e2e.mjs`) | pass | **28 / 28, locally and on the live URL**: browse → filter → product → colour + size → bag → WELCOME10 → checkout validation → confirmation; free shipping after discount; bag survives reload; wishlist; search; Escape + focus return; mobile menu; 09 shows "Photo coming soon"; tap targets ≥ 44 px; no horizontal scroll 360–1920 px; desktop gallery width; sticky bar hidden on load; zero console errors |
 | Broken images | none | none (all routes × 390/1440, `tools/qa/imgcheck.mjs`) |
 | Keyboard | full use | Skip link, visible focus, focus-trapped drawers with Escape and focus return, radio-group arrows for size and colour |
 | Reduced motion | respected | All motion is behind `prefers-reduced-motion` |
