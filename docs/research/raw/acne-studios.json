@@ -1,0 +1,12 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Acne Studios",
+ "url": "https://www.acnestudios.com",
+ "slug": "acne-studios",
+ "status": "ok",
+ "reused": true,
+ "files": [
+  "desktop",
+  "mobile"
+ ]
+}

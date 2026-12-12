@@ -1,0 +1,33 @@
+{
+ "group": "5 Award-recognised",
+ "name": "Ganni",
+ "url": "https://www.ganni.com",
+ "slug": "ganni",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "ganni-desktop.jpg",
+   "kb": 64
+  },
+  "mobile": {
+   "file": "ganni-mobile.jpg",
+   "kb": 67
+  }
+ },
+ "title": "GANNI \u2013 Women's Designer Fashion, Bags & Accessories | Official Site",
+ "finalUrl": "https://www.ganni.com/en-in/home",
+ "style": {
+  "headingFont": "Helvetica Neue For Ganni",
+  "headingSize": "22px",
+  "bodyFont": "Helvetica Neue For Ganni",
+  "loadedFonts": [
+   "Helvetica Neue For Ganni",
+   "HelveticaNeue"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productError": "no product link found on home page; pass --product URL",
+ "http": 200
+}

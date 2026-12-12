@@ -1,0 +1,32 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "Filippa K",
+ "url": "https://www.filippa-k.com",
+ "slug": "filippa-k",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "filippa-k-desktop.jpg",
+   "kb": 167
+  },
+  "mobile": {
+   "file": "filippa-k-mobile.jpg",
+   "kb": 165
+  }
+ },
+ "title": "Swedish design for women and men | FILIPPA K",
+ "finalUrl": "https://www.filippa-k.com/in/en",
+ "style": {
+  "headingFont": "ui-sans-serif",
+  "headingSize": "16px",
+  "bodyFont": "ui-sans-serif",
+  "loadedFonts": [
+   "THEINHARDT"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productError": "no product link found on home page; pass --product URL",
+ "http": 200
+}

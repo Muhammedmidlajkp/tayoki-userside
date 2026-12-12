@@ -1,0 +1,36 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Studio Nicholson",
+ "url": "https://www.studionicholson.com",
+ "slug": "studio-nicholson",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "studio-nicholson-desktop.jpg",
+   "kb": 117
+  },
+  "mobile": {
+   "file": "studio-nicholson-mobile.jpg",
+   "kb": 147
+  },
+  "product": {
+   "file": "studio-nicholson-product.jpg",
+   "kb": 37
+  }
+ },
+ "title": "Studio Nicholson | Ready-to-wear, Shoes and Accessories",
+ "finalUrl": "https://www.studionicholson.com/",
+ "style": {
+  "headingFont": "neue-haas-grotesk-text",
+  "headingSize": "64px",
+  "bodyFont": "neue-haas-grotesk-text",
+  "loadedFonts": [
+   "neue-haas-grotesk-text"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgba(0, 0, 0, 0.75)"
+ },
+ "productUrl": "https://www.studionicholson.com/products/gift-card",
+ "http": 200
+}

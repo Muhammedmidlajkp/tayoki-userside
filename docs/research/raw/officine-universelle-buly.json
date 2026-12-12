@@ -1,0 +1,39 @@
+{
+ "group": "5 Award-recognised",
+ "name": "Officine Universelle Buly",
+ "url": "https://www.buly1803.com",
+ "slug": "officine-universelle-buly",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "officine-universelle-buly-desktop.jpg",
+   "kb": 173
+  },
+  "mobile": {
+   "file": "officine-universelle-buly-mobile.jpg",
+   "kb": 148
+  },
+  "product": {
+   "file": "officine-universelle-buly-product.jpg",
+   "kb": 109
+  }
+ },
+ "title": "Officine Universelle Buly | Parfums, Soins et Accessoires de beaut\u00e9",
+ "finalUrl": "https://buly1803.com/",
+ "style": {
+  "headingFont": "Officine Universelle",
+  "headingSize": "60px",
+  "bodyFont": "Caslon Universelle",
+  "loadedFonts": [
+   "Officine Universelle",
+   "Ari Clean",
+   "Caslon Universelle",
+   "swiper-icons"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(18, 18, 18)"
+ },
+ "productUrl": "https://buly1803.com/products/blaireau-en-crin-et-bois-de-hetre",
+ "http": 200
+}

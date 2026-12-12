@@ -1,0 +1,37 @@
+{
+ "group": "4 Retailers and Indian brands",
+ "name": "The Pant Project",
+ "url": "https://thepantproject.com",
+ "slug": "the-pant-project",
+ "files": {
+  "desktop": {
+   "file": "the-pant-project-desktop.jpg",
+   "kb": 178
+  },
+  "mobile": {
+   "file": "the-pant-project-mobile.jpg",
+   "kb": 160
+  },
+  "product": {
+   "file": "the-pant-project-product.jpg",
+   "kb": 69
+  }
+ },
+ "status": "ok",
+ "title": "The Pant Project - Custom Made Pants & Ready to wear for Men & Women",
+ "finalUrl": "https://pantproject.com/",
+ "style": {
+  "headingFont": "Lato",
+  "headingSize": "28px",
+  "bodyFont": "Lato",
+  "loadedFonts": [
+   "Lato",
+   "Didot"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(28, 27, 27)"
+ },
+ "productUrl": "https://pantproject.com/products/digital-gift-card?ref_=nav_menu",
+ "http": 200,
+ "exit": 0
+}

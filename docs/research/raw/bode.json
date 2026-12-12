@@ -1,0 +1,13 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Bode",
+ "url": "https://bode.com",
+ "slug": "bode",
+ "status": "ok",
+ "reused": true,
+ "files": [
+  "desktop",
+  "mobile",
+  "product"
+ ]
+}

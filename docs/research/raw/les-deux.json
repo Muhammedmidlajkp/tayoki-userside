@@ -1,0 +1,39 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Les Deux",
+ "url": "https://lesdeux.com",
+ "slug": "les-deux",
+ "files": {
+  "desktop": {
+   "file": "les-deux-desktop.jpg",
+   "kb": 186
+  },
+  "mobile": {
+   "file": "les-deux-mobile.jpg",
+   "kb": 118
+  },
+  "product": {
+   "file": "les-deux-product.jpg",
+   "kb": 87
+  }
+ },
+ "status": "ok",
+ "title": "Official Les Deux Brandsite & Online Store | Les Deux",
+ "finalUrl": "https://lesdeux.com/",
+ "style": {
+  "headingFont": "Libre Baskerville",
+  "headingSize": "16px",
+  "bodyFont": "Garnett",
+  "loadedFonts": [
+   "Open Sans",
+   "Garnett-Medium",
+   "Libre Baskerville",
+   "Nunito-Sans-Klaviyo-Hosted"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://lesdeux.com/products/check-structure-knitted-ls-polo-potent-purple",
+ "http": 200,
+ "exit": 0
+}

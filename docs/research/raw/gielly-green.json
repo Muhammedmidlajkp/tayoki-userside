@@ -1,0 +1,34 @@
+{
+ "group": "5 Award-recognised",
+ "name": "Gielly Green",
+ "url": "https://www.giellygreen.co.uk",
+ "slug": "gielly-green",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "gielly-green-desktop.jpg",
+   "kb": 78
+  },
+  "mobile": {
+   "file": "gielly-green-mobile.jpg",
+   "kb": 114
+  }
+ },
+ "title": "Gielly Green London | Luxury Hair Salon London | Celebrity Hair Salon London | Gielly Green",
+ "finalUrl": "https://giellygreen.co.uk/",
+ "style": {
+  "headingFont": null,
+  "headingSize": null,
+  "bodyFont": "GT America",
+  "loadedFonts": [
+   "GT America",
+   "GT America Mono",
+   "Sagittaire"
+  ],
+  "bodyBg": "rgb(242, 240, 237)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productError": "no product link found on home page; pass --product URL",
+ "http": 200
+}

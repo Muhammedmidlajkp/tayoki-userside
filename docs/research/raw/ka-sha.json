@@ -1,0 +1,12 @@
+{
+ "group": "4 Retailers and Indian brands",
+ "name": "Ka-Sha",
+ "url": "https://www.kashaindia.com",
+ "slug": "ka-sha",
+ "status": "dropped",
+ "exit": 2,
+ "files": {},
+ "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.kashaindia.com/",
+ "blocked": true,
+ "http": 0
+}

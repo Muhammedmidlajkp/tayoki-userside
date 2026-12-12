@@ -1,0 +1,12 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "COS",
+ "url": "https://www.cos.com",
+ "slug": "cos",
+ "status": "dropped",
+ "exit": 2,
+ "files": {},
+ "title": "Access Denied",
+ "blocked": true,
+ "http": 403
+}

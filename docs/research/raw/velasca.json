@@ -1,0 +1,33 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Velasca",
+ "url": "https://www.velasca.com",
+ "slug": "velasca",
+ "files": {
+  "desktop": {
+   "file": "velasca-desktop.jpg",
+   "kb": 209
+  },
+  "mobile": {
+   "file": "velasca-mobile.jpg",
+   "kb": 231
+  }
+ },
+ "status": "ok",
+ "title": "Velasca | Italian style, made to last",
+ "finalUrl": "https://www.velasca.com/",
+ "style": {
+  "headingFont": "Jost",
+  "headingSize": "20px",
+  "bodyFont": "Jost",
+  "loadedFonts": [
+   "Jomolhari",
+   "Jost"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(49, 51, 50)"
+ },
+ "productError": "no product link found on home page; pass --product URL",
+ "http": 200,
+ "exit": 0
+}

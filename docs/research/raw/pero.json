@@ -1,0 +1,12 @@
+{
+ "group": "4 Retailers and Indian brands",
+ "name": "Péro",
+ "url": "https://www.pero.co.in",
+ "slug": "pero",
+ "files": {},
+ "status": "dropped",
+ "error": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://www.pero.co.in/",
+ "blocked": true,
+ "http": 0,
+ "exit": 2
+}

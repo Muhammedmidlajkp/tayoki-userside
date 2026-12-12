@@ -1,0 +1,37 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "Inis Meáin",
+ "url": "https://www.inismeain.ie",
+ "slug": "inis-meain",
+ "files": {
+  "desktop": {
+   "file": "inis-meain-desktop.jpg",
+   "kb": 62
+  },
+  "mobile": {
+   "file": "inis-meain-mobile.jpg",
+   "kb": 148
+  },
+  "product": {
+   "file": "inis-meain-product.jpg",
+   "kb": 99
+  }
+ },
+ "status": "ok",
+ "title": "Inis Meáin Knitting Co. | Cashmere, Merino Wool & Cotton Knitwear – Inis Meáin Knitting Company",
+ "finalUrl": "https://inismeain.ie/",
+ "style": {
+  "headingFont": "FFSignaSerifStencilWebProBook",
+  "headingSize": "13px",
+  "bodyFont": "SkolarWeb",
+  "loadedFonts": [
+   "SkolarWeb",
+   "FFSignaSerifStencilWebProBook"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(35, 31, 32)"
+ },
+ "productUrl": "https://inismeain.ie/products/gift-card",
+ "http": 200,
+ "exit": 0
+}

@@ -1,0 +1,37 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Sunspel",
+ "url": "https://www.sunspel.com",
+ "slug": "sunspel",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "sunspel-desktop.jpg",
+   "kb": 249
+  },
+  "mobile": {
+   "file": "sunspel-mobile.jpg",
+   "kb": 247
+  },
+  "product": {
+   "file": "sunspel-product.jpg",
+   "kb": 120
+  }
+ },
+ "title": "Luxury British Men's & Women's Clothing | Sunspel",
+ "finalUrl": "https://www.sunspel.com/",
+ "style": {
+  "headingFont": "Sunspel Standard",
+  "headingSize": "15px",
+  "bodyFont": "Sunspel Standard",
+  "loadedFonts": [
+   "Sunspel Standard",
+   "Grotesque MT"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(125, 125, 125)"
+ },
+ "productUrl": "https://www.sunspel.com/products/mens-shetland-crew-neck-jumper-in-powder-blue-mjum8266-buxi",
+ "http": 200
+}

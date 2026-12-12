@@ -1,0 +1,36 @@
+{
+ "group": "5 Award-recognised",
+ "name": "Ace & Tate",
+ "url": "https://www.aceandtate.com",
+ "slug": "ace-and-tate",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "ace-and-tate-desktop.jpg",
+   "kb": 188
+  },
+  "mobile": {
+   "file": "ace-and-tate-mobile.jpg",
+   "kb": 171
+  },
+  "product": {
+   "file": "ace-and-tate-product.jpg",
+   "kb": 73
+  }
+ },
+ "title": "Quality Prescription Glasses from \u20ac145 | Ace & Tate",
+ "finalUrl": "https://www.aceandtate.com/nl-en#country-select",
+ "style": {
+  "headingFont": "AmperSans",
+  "headingSize": "43px",
+  "bodyFont": "AmperSans",
+  "loadedFonts": [
+   "AmperSans"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://www.aceandtate.com/nl-en/products/tinted-lenses",
+ "http": 200
+}

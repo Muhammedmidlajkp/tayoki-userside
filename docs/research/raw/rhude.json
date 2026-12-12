@@ -1,0 +1,12 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Rhude",
+ "url": "https://www.rhude.com",
+ "slug": "rhude",
+ "status": "dropped",
+ "exit": 2,
+ "files": {},
+ "error": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://www.rhude.com/",
+ "blocked": true,
+ "http": 0
+}

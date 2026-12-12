@@ -1,0 +1,38 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Noah",
+ "url": "https://noahny.com",
+ "slug": "noah",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "noah-desktop.jpg",
+   "kb": 261
+  },
+  "mobile": {
+   "file": "noah-mobile.jpg",
+   "kb": 258
+  },
+  "product": {
+   "file": "noah-product.jpg",
+   "kb": 101
+  }
+ },
+ "title": "Noah: Clothing Made Responsibly - Noah",
+ "finalUrl": "https://noahny.com/",
+ "style": {
+  "headingFont": "Archivo",
+  "headingSize": "10px",
+  "bodyFont": "Archivo",
+  "loadedFonts": [
+   "Archivo",
+   "Playfair Display",
+   "swiper-icons"
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://noahny.com/products/hold-fast-styling-paste",
+ "http": 200
+}

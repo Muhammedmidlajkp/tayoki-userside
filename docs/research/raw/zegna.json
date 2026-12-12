@@ -1,0 +1,12 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "Zegna",
+ "url": "https://www.zegna.com",
+ "slug": "zegna",
+ "status": "dropped",
+ "exit": 2,
+ "files": {},
+ "title": "Access Denied",
+ "blocked": true,
+ "http": 403
+}

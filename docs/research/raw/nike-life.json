@@ -1,0 +1,33 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Nike Life",
+ "url": "https://www.thisisneverthat.com",
+ "slug": "nike-life",
+ "files": {
+  "desktop": {
+   "file": "nike-life-desktop.jpg",
+   "kb": 294
+  },
+  "mobile": {
+   "file": "nike-life-mobile.jpg",
+   "kb": 244
+  }
+ },
+ "status": "ok",
+ "title": "thisisneverthat®",
+ "finalUrl": "https://www.thisisneverthat.com/",
+ "style": {
+  "headingFont": null,
+  "headingSize": null,
+  "bodyFont": "thisisneverthat",
+  "loadedFonts": [
+   "Pretendard Variable",
+   "thisisneverthat"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productError": "no product link found on home page; pass --product URL",
+ "http": 200,
+ "exit": 0
+}

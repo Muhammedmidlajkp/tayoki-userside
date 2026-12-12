@@ -1,0 +1,12 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Story mfg.",
+ "url": "https://www.storymfg.com",
+ "slug": "story-mfg",
+ "status": "ok",
+ "reused": true,
+ "files": [
+  "desktop",
+  "product"
+ ]
+}

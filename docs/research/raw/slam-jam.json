@@ -1,0 +1,41 @@
+{
+ "group": "4 Retailers and Indian brands",
+ "name": "Slam Jam",
+ "url": "https://www.slamjam.com",
+ "slug": "slam-jam",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "slam-jam-desktop.jpg",
+   "kb": 217
+  },
+  "mobile": {
+   "file": "slam-jam-mobile.jpg",
+   "kb": 208
+  },
+  "product": {
+   "file": "slam-jam-product.jpg",
+   "kb": 96
+  }
+ },
+ "title": "Slam Jam\u00ae - Clothing and Attitude for the Global Underground",
+ "finalUrl": "https://slamjam.com/",
+ "style": {
+  "headingFont": "SJHelveticaRoman",
+  "headingSize": "30px",
+  "bodyFont": "Helvetica-Regular",
+  "loadedFonts": [
+   "accessibly",
+   "WebSocialFonts",
+   "SJHelveticaRoman",
+   "SJHelveticaPixel",
+   "Helvetica-Regular",
+   "Helvetica-Medium"
+  ],
+  "bodyBg": "rgb(243, 243, 243)",
+  "bodyColor": "rgb(26, 24, 24)"
+ },
+ "productUrl": "https://slamjam.com/products/slam-jam-accessories-chaos-is-order-logo-carabiner-grey-j340257",
+ "http": 200
+}

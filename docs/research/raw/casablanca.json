@@ -1,0 +1,12 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "Casablanca",
+ "url": "https://casablancaparis.com",
+ "slug": "casablanca",
+ "status": "ok",
+ "reused": true,
+ "files": [
+  "desktop",
+  "mobile"
+ ]
+}

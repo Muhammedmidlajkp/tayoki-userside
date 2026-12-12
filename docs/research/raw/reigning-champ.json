@@ -1,0 +1,13 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Reigning Champ",
+ "url": "https://reigningchamp.com",
+ "slug": "reigning-champ",
+ "status": "ok",
+ "reused": true,
+ "files": [
+  "desktop",
+  "mobile",
+  "product"
+ ]
+}

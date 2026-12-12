@@ -1,0 +1,12 @@
+{
+ "group": "1 Contemporary menswear",
+ "name": "Auralee",
+ "url": "https://auralee.jp",
+ "slug": "auralee",
+ "status": "ok",
+ "reused": true,
+ "files": [
+  "desktop",
+  "mobile"
+ ]
+}

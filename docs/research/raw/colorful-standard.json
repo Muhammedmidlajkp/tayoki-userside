@@ -1,0 +1,13 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Colorful Standard",
+ "url": "https://colorfulstandard.com",
+ "slug": "colorful-standard",
+ "status": "ok",
+ "reused": true,
+ "files": [
+  "desktop",
+  "mobile",
+  "product"
+ ]
+}

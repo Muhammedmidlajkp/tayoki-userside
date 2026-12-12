@@ -1,0 +1,12 @@
+{
+ "group": "4 Retailers and Indian brands",
+ "name": "Mr Porter",
+ "url": "https://www.mrporter.com",
+ "slug": "mr-porter",
+ "status": "dropped",
+ "exit": 2,
+ "files": {},
+ "title": "Access Denied",
+ "blocked": true,
+ "http": 403
+}

@@ -1,0 +1,37 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Wood Wood",
+ "url": "https://www.woodwood.com",
+ "slug": "wood-wood",
+ "files": {
+  "desktop": {
+   "file": "wood-wood-desktop.jpg",
+   "kb": 233
+  },
+  "mobile": {
+   "file": "wood-wood-mobile.jpg",
+   "kb": 223
+  },
+  "product": {
+   "file": "wood-wood-product.jpg",
+   "kb": 63
+  }
+ },
+ "status": "ok",
+ "title": "WOOD WOOD - Official webshop | Clothing & accessories",
+ "finalUrl": "https://www.woodwood.com/en-eu",
+ "style": {
+  "headingFont": "Roboto",
+  "headingSize": "20px",
+  "bodyFont": "wwbeta8",
+  "loadedFonts": [
+   "wwbeta8",
+   "Inter"
+  ],
+  "bodyBg": "rgb(249, 250, 251)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://www.woodwood.com/en-eu/shop/accessories/caps-hats-beanies",
+ "http": 200,
+ "exit": 0
+}

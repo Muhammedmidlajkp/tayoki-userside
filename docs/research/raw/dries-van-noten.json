@@ -1,0 +1,37 @@
+{
+ "group": "5 Award-recognised",
+ "name": "Dries Van Noten",
+ "url": "https://www.driesvannoten.com",
+ "slug": "dries-van-noten",
+ "status": 200,
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "dries-van-noten-desktop.jpg",
+   "kb": 46
+  },
+  "mobile": {
+   "file": "dries-van-noten-mobile.jpg",
+   "kb": 171
+  },
+  "product": {
+   "file": "dries-van-noten-product.jpg",
+   "kb": 44
+  }
+ },
+ "title": "Dries Van Noten",
+ "finalUrl": "https://www.driesvannoten.com/",
+ "style": {
+  "headingFont": "Akzidenz-Grotesk-Pro",
+  "headingSize": "13px",
+  "bodyFont": "Akzidenz-Grotesk-Pro",
+  "loadedFonts": [
+   "Akzidenz-Grotesk-Pro",
+   "Rongel-Regular",
+   "DVN"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(35, 31, 32)"
+ },
+ "productUrl": "https://www.driesvannoten.com/products/digital-gift-card"
+}

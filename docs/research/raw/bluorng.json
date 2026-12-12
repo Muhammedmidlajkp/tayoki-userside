@@ -1,0 +1,42 @@
+{
+ "group": "4 Retailers and Indian brands",
+ "name": "Bluorng",
+ "url": "https://www.bluorng.com",
+ "slug": "bluorng",
+ "status": "ok",
+ "exit": 0,
+ "files": {
+  "desktop": {
+   "file": "bluorng-desktop.jpg",
+   "kb": 189
+  },
+  "mobile": {
+   "file": "bluorng-mobile.jpg",
+   "kb": 216
+  },
+  "product": {
+   "file": "bluorng-product.jpg",
+   "kb": 91
+  }
+ },
+ "title": "Bluorng (pronounced \u201cBlue~Orange\u201d) \u2013 BLUORNG",
+ "finalUrl": "https://bluorng.com/",
+ "style": {
+  "headingFont": "nits-Pro-Display-Bold",
+  "headingSize": "25.92px",
+  "bodyFont": "Assistant",
+  "loadedFonts": [
+   "neue-haas-grotesk-text",
+   "Assistant",
+   "nits-UIText-Regular",
+   "nits-Pro-Text-Medium",
+   "nits-Pro-Display-Bold",
+   "nits-Pro-Display-Medium",
+   "Inter"
+  ],
+  "bodyBg": "rgb(239, 239, 239)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://bluorng.com/products/black-rich-in-peace-hoodie",
+ "http": 200
+}

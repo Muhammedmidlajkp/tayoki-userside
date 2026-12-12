@@ -1,0 +1,13 @@
+{
+ "group": "3 Premium streetwear and DTC",
+ "name": "Fear of God",
+ "url": "https://fearofgod.com",
+ "slug": "fear-of-god",
+ "status": "ok",
+ "reused": true,
+ "files": [
+  "desktop",
+  "mobile",
+  "product"
+ ]
+}

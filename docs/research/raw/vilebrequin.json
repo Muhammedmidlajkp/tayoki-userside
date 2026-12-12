@@ -1,0 +1,37 @@
+{
+ "group": "2 Knit, resort and luxury",
+ "name": "Vilebrequin",
+ "url": "https://www.vilebrequin.com",
+ "slug": "vilebrequin",
+ "files": {
+  "desktop": {
+   "file": "vilebrequin-desktop.jpg",
+   "kb": 234
+  },
+  "mobile": {
+   "file": "vilebrequin-mobile.jpg",
+   "kb": 248
+  },
+  "product": {
+   "file": "vilebrequin-product.jpg",
+   "kb": 86
+  }
+ },
+ "status": "ok",
+ "title": "Vilebrequin Official Website | Luxury Swimwear & Summer Clothes",
+ "finalUrl": "https://www.vilebrequin.com/eu/en/home",
+ "style": {
+  "headingFont": "Anton",
+  "headingSize": "22px",
+  "bodyFont": "Inter",
+  "loadedFonts": [
+   "Anton",
+   "Inter"
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(0, 0, 0)"
+ },
+ "productUrl": "https://www.vilebrequin.com/eu/en/product/SPSF7137-390",
+ "http": 200,
+ "exit": 0
+}
