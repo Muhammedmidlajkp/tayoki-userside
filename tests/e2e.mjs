@@ -26,7 +26,7 @@ const track = (page) => {
   check('home has h1', (await page.locator('h1').innerText()).includes('Knit for'));
 
   await page.getByRole('link', { name: 'Shop', exact: true }).first().click();
-  await page.waitForURL(/\/shop\/?/);
+  await page.waitForURL(/\/shop\/?/, { waitUntil: 'commit' });
   const total = await page.locator('article.card').count();
   check('shop lists 11 colourways', total === 11, `${total}`);
 
@@ -38,13 +38,13 @@ const track = (page) => {
   check('filter is in the URL', page.url().includes('style=leopard-jacquard'));
 
   await page.locator('article.card h3 a').first().click();
-  await page.waitForURL(/\/products\/leopard-jacquard-knit-tee\//);
+  await page.waitForURL(/\/products\/leopard-jacquard-knit-tee\//, { waitUntil: 'commit' });
   check('product page opened', (await page.locator('h1').innerText()).includes('Leopard'));
   const gw = await page.evaluate(() => Math.round(document.querySelector('.pdp-gallery img')?.getBoundingClientRect().width ?? 0));
   check('desktop gallery main image >= 500px wide', gw >= 500, `${gw}px`);
 
   await page.getByRole('radio', { name: 'Forest Green, Olive & Black' }).click();
-  await page.waitForURL(/colour=forest-olive-black/);
+  await page.waitForURL(/colour=forest-olive-black/, { waitUntil: 'commit' });
   check('colour swatch updates URL', page.url().includes('colour=forest-olive-black'));
 
   await page.getByRole('button', { name: /^Add to bag/ }).first().click();
@@ -70,7 +70,7 @@ const track = (page) => {
   check('WELCOME10 gives 10% off (₹1,999 → ₹1,799)', inr(totalText) === 1799, totalText);
 
   await drawer.getByRole('link', { name: 'Checkout' }).click();
-  await page.waitForURL(/\/checkout\/$/);
+  await page.waitForURL(/\/checkout\/$/, { waitUntil: 'commit' });
   await page.getByRole('button', { name: /^(Pay|Place order)/ }).click();
   check('checkout validates empty form', (await page.locator('.field-error').count()) >= 6);
   await page.getByLabel('Email').fill('test@example.com');
@@ -82,7 +82,7 @@ const track = (page) => {
   await page.getByLabel('State').selectOption('Kerala');
   await page.getByLabel(/Cash on delivery/).check();
   await page.getByRole('button', { name: 'Place order' }).click();
-  await page.waitForURL(/confirmation/);
+  await page.waitForURL(/confirmation/, { waitUntil: 'commit' });
   const conf = await page.locator('main').innerText();
   check('confirmation page', conf.includes('Thank you, Arjun') && conf.includes('demo order'));
   check('bag empty after order', !(await page.getByRole('button', { name: /Bag, 0 items/ }).count()) === false);
@@ -117,7 +117,7 @@ const track = (page) => {
   await page.waitForTimeout(200);
   check('search drawer finds polos', (await page.getByRole('dialog', { name: 'Search' }).locator('li').count()) === 2);
   await page.keyboard.press('Enter');
-  await page.waitForURL(/search\/\?q=polo/);
+  await page.waitForURL(/search\/\?q=polo/, { waitUntil: 'commit' });
   await page.waitForTimeout(300);
   check('search page results', (await page.locator('article.card').count()) === 2);
   await page.keyboard.press('Escape');
@@ -145,7 +145,7 @@ const track = (page) => {
   await page.waitForTimeout(700);
   check('mobile menu opens', await menu.isVisible());
   await menu.getByRole('link', { name: 'Polos' }).first().click();
-  await page.waitForURL(/knit-polos/);
+  await page.waitForURL(/knit-polos/, { waitUntil: 'commit' });
   check('mobile menu navigates', (await page.locator('h1').innerText()).includes('Knit polos'));
   await page.goto(BASE + '/products/leopard-jacquard-knit-tee/');
   await page.waitForTimeout(600);

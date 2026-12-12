@@ -15,7 +15,7 @@ Open owner questions were answered with the safest default; each default is list
 | 4 Images | Real photos done; **AI images not generated** (see defaults) | `assets/products/clean/`, `public/images/` |
 | 5 Build | Done: 25 static pages | `src/` |
 | 6 QA | Done: 3 critique rounds (6.3 → 7.2 → 7.5), e2e 28/28, Lighthouse mobile 90–93 / 100 / 100 / 100 | `docs/qa/` |
-| 7 Ship | Deploying via GitHub Actions | `docs/qa/final-report.md` |
+| 7 Ship | **Live** at https://muhammedmidlajkp.github.io/tayoki-userside/ (PR #1 merged; e2e 28/28 on live; Lighthouse mobile 96–99) | `docs/qa/final-report.md` |
 
 ## Defaults taken without the owner (change any of them later)
 - "Weights in Grams" is never named in copy; the garment labels stay visible in photos (product truth).
