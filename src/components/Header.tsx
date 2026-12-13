@@ -36,6 +36,16 @@ export function Header() {
   const [menu, setMenu] = useState(false);
   const [search, setSearch] = useState(false);
   const [q, setQ] = useState('');
+  // Home: header sits transparent over the hero, then turns solid (with blur) once the page scrolls.
+  const home = path === '/';
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    if (!home) return;
+    const on = () => setScrolled(window.scrollY > 24);
+    on();
+    window.addEventListener('scroll', on, { passive: true });
+    return () => window.removeEventListener('scroll', on);
+  }, [home]);
 
   useEffect(() => {
     setMenu(false);
@@ -56,7 +66,7 @@ export function Header() {
       <p className="announce">
         {STORE.announcement}
       </p>
-      <header className="header">
+      <header className="header" data-hero={home ? (scrolled ? 'solid' : 'over') : undefined}>
         <div className="wrap header-inner">
           <div className="flex items-center">
             <button type="button" className="icon-btn show-sm -ml-3" aria-label="Open menu" aria-expanded={menu} onClick={() => setMenu(true)}>

@@ -21,10 +21,16 @@
   --line-inverse: rgb(243 240 232 / 0.22);
   --focus: var(--forest);
   --focus-inverse: var(--paper);
+  /* home hero: navy block. paper/navy 13.6:1 · paper-60/navy 7.7:1 · coral/navy 3.7:1 (large text only) · ink/coral 5.1:1 */
+  --hero-bg: var(--navy);
+  --hero-fg: var(--paper);
+  --hero-accent: var(--coral);
+  --header-glass: rgb(243 240 232 / 0.86);
 
   /* type */
   --font-display: 'Bodoni Moda', 'Didot', 'Bodoni 72', Georgia, serif;
   --font-sans: 'Switzer', 'Helvetica Neue', Helvetica, sans-serif;
+  --font-condensed: 'Anton', 'Impact', 'Arial Narrow Bold', sans-serif; /* home hero headline only (OFL, self-hosted) */
   --fs-label: 0.75rem;      /* 12 */
   --fs-small: 0.875rem;     /* 14 */
   --fs-body: 1rem;          /* 16 */
@@ -33,6 +39,8 @@
   --fs-h3: clamp(2.5rem, 2.1rem + 1.2vw, 3rem); /* Bodoni minimum 40px */
   --fs-h2: clamp(2.5rem, 1.6rem + 3.4vw, 4.75rem);
   --fs-h1: clamp(3.25rem, 1.6rem + 6.6vw, 8.75rem);
+  --fs-hero: clamp(3rem, 10vw, 9rem);
+  --tracking-condensed: -0.01em;
   --lh-tight: 0.92;
   --lh-snug: 1.15;
   --lh-body: 1.55;

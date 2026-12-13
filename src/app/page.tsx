@@ -1,51 +1,18 @@
 import Link from 'next/link';
 import { Img } from '@/components/Img';
 import { ProductCard } from '@/components/ProductCard';
+import { Hero } from '@/components/home/Hero';
 import { Swatch } from '@/components/ui';
 import { collections, getVariant, shopVariants, productHref, COLOUR_FAMILIES, allVariants } from '@/data/products';
 
-const variantByNum = (n: string) => allVariants.find((v) => v.colour.images.detail === `${n}-detail`)!;
 
 export default function Home() {
   const newIn = shopVariants.filter((v) => v.colour.images.packshot).slice(0, 6);
   const edit = shopVariants.slice(0, 8);
   return (
     <>
-      {/* 3. Hero: the knit is the image */}
-      <section className="wrap hero" aria-labelledby="hero-title">
-        <div className="hero-copy">
-          <h1 id="hero-title" className="display h1">
-            <span className="line-mask"><span>Knit for</span></span>
-            <span className="line-mask"><span>warm days.</span></span>
-          </h1>
-          <p className="lead mt-6">Jacquard tees and knit polos with the pattern knitted in, not printed. Relaxed, boxy shapes finished with ribbed trims.</p>
-          <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
-            <Link href="/shop/" className="btn">Shop the knits</Link>
-            <Link href="/collections/" className="link font-medium min-h-[var(--tap)] inline-flex items-center">Explore collections</Link>
-          </div>
-        </div>
-        <div className="hero-media">
-          {(() => {
-            const main = variantByNum('05');
-            return (
-              <Link href={productHref(main.style.slug, main.colour.slug)} className="plate ratio-45 hero-main" aria-label={`${main.style.name}, ${main.colour.name}`}>
-                <Img name="05-pack" alt={`${main.style.name} in ${main.colour.name}, laid flat`} sizes="(min-width: 960px) 38vw, 64vw" priority />
-              </Link>
-            );
-          })()}
-          <div className="hero-side">
-            {['07', '03'].map((n) => {
-              const v = variantByNum(n);
-              return (
-                <Link key={n} href={productHref(v.style.slug, v.colour.slug)} className="plate ratio-45" aria-label={`${v.style.name}, ${v.colour.name}`}>
-                  <Img name={`${n}-detail`} alt="" sizes="(min-width: 960px) 19vw, 32vw" />
-                  <span className="tile-name" aria-hidden="true">{v.colour.name}</span>
-                </Link>
-              );
-            })}
-          </div>
-        </div>
-      </section>
+      {/* 3. Hero: navy block, condensed headline, real garment cut-outs */}
+      <Hero />
 
       {/* 4. New in */}
       <section className="wrap pb-[var(--section)]" aria-labelledby="new-in">

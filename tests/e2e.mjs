@@ -23,7 +23,7 @@ const track = (page) => {
   const page = await ctx.newPage();
   track(page);
   await page.goto(BASE + '/');
-  check('home has h1', (await page.locator('h1').innerText()).includes('Knit for'));
+  check('home has one h1 (hero)', (await page.locator('h1').count()) === 1 && /knit loud/i.test(await page.locator('section[aria-label="Hero"] h1').innerText()));
 
   await page.getByRole('link', { name: 'Shop', exact: true }).first().click();
   await page.waitForURL(/\/shop\/?/, { waitUntil: 'commit' });
