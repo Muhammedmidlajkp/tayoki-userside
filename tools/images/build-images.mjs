@@ -41,6 +41,24 @@ for (const f of fs.readdirSync(clean).sort()) {
   else if (f.endsWith('.png')) await exportSet(path.join(clean, f), `${num}-pack`, [320, 480, 768, 1080, 1440]);
 }
 
+// Hero cut-outs (tools/images/cutout.py): real garment pixels on transparency. AVIF/WebP + PNG fallback.
+const cutDir = path.join(root, 'assets/products/cutout');
+if (fs.existsSync(cutDir)) {
+  for (const f of fs.readdirSync(cutDir).filter((f) => f.endsWith('-cutout.png'))) {
+    const name = f.replace('-cutout.png', '-cut');
+    const src = path.join(cutDir, f);
+    const cm = await sharp(src).metadata();
+    const widths = [400, 640, 960].filter((w) => w <= cm.width);
+    for (const w of widths) {
+      const base = path.join(out, 'products', `${name}-${w}`);
+      await sharp(src).resize({ width: w }).avif({ quality: 60, effort: 6 }).toFile(base + '.avif');
+      await sharp(src).resize({ width: w }).webp({ quality: 82, alphaQuality: 90 }).toFile(base + '.webp');
+      await sharp(src).resize({ width: w }).png({ compressionLevel: 9, palette: false }).toFile(base + '.png');
+    }
+    meta[name] = { w: cm.width, h: cm.height, widths, color: 'transparent' };
+  }
+}
+
 // Logo: proportional scaling only. LOGO_MODE (docs/brief/01-PROMPT.md):
 //   'original'      -> the supplied file as-is (TAYOKI + JUNIOR)
 //   'wordmark-only' -> the same file cropped to the TAYOKI wordmark (rows 0-253; rows 254-324

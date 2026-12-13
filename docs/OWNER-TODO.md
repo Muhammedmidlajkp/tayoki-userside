@@ -44,3 +44,4 @@ Search the code for `TODO_OWNER` to find each one.
 | 20 | Customer accounts (optional; guest checkout works) | `src/app/account/page.tsx` |
 | 21 | Product prices in search results: once prices are real, add `offers` to the Product JSON-LD | `src/app/products/[style]/page.tsx` |
 | 22 | AI campaign images (Phase 4 of the brief): the image server can't see your Gemini key when launched from the desktop app. To run it, start Claude Code from a terminal where `GEMINI_API_KEY` is set, then ask for the image test round (2 images) | `docs/brief/03-IMAGE-SHOTLIST.md` |
+| 23 | Hero campaign photo (optional): the home hero uses cut-outs of the real polo and floral tee. A model photo would lift it; sizes and framing are in the note | `docs/design/hero-images.md` |

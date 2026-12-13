@@ -18,3 +18,12 @@
 - Header and footer logo heights adjusted so the wordmark keeps the same width as before (~180 px desktop header, ~126 px mobile).
 - Share image (og-image.jpg): wordmark given its own space left of the three packshots (it used to overlap the first one).
 - Owner to-do #15 closed. QA: tsc clean, e2e 28/28, screenshots at 390/768/1280/1440 with no overflow or console errors.
+
+## 13 Dec 2026, Home hero redesign (owner brief)
+- New hero (`src/components/home/Hero.tsx`): full-viewport navy block, condensed Anton headline "Knit loud. / Wear easy." (self-hosted, OFL; home only), coral accent, two actions, eyebrow from real counts (4 styles, 11 colours).
+- Imagery: real photos 06 and 01 with only the background removed (`tools/images/cutout.py`, holes in the Vision mask filled from the original photo; every opaque pixel checked against the original). Product chips with name + price pinned to each garment (desktop).
+- Motion: masked line reveal (80 ms stagger), garment scale-in, CTAs last, pointer parallax, magnetic primary button, scroll-linked headline scale/fade. All off with reduced motion. LCP image is never invisible.
+- Ticker strip with confirmed facts only (free shipping over ₹999, exchanges within 7 days, dispatch 1–2 days) and a pause button (WCAG 2.2.2); "Scroll" link to New in.
+- Header: transparent over the hero on home, paper with blur once scrolled; other pages unchanged.
+- Owner choices: men's knitwear kept (brief's "kids" placeholder and "Small fit" tagline not used), condensed type in the site palette, no unconfirmed claims ("Winter '26", "every Friday", "returns").
+- QA: e2e 28/28 (home h1 check updated), screenshots 390/768/1280/1440 with no overflow or console errors, keyboard order checked.

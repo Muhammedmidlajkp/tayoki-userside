@@ -30,6 +30,7 @@ const FONTS = [
   { family: 'Switzer', file: 'switzer-400.woff2', weight: '400', style: 'normal', preload: true },
   { family: 'Switzer', file: 'switzer-500.woff2', weight: '500', style: 'normal', preload: false },
   { family: 'Switzer', file: 'switzer-600.woff2', weight: '600', style: 'normal', preload: false },
+  { family: 'Anton', file: 'anton-400.woff2', weight: '400', style: 'normal', preload: false }, // preloaded by the home hero only
 ];
 const fontCss = FONTS.map(
   (f) => `@font-face{font-family:'${f.family}';src:url('${asset('/fonts/' + f.file)}') format('woff2');font-weight:${f.weight};font-style:${f.style};font-display:swap}`
