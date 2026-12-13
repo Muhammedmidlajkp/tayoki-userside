@@ -81,7 +81,7 @@
 .header { position: sticky; top: 0; z-index: 40; background: var(--paper); border-bottom: 1px solid var(--line); transition: background var(--dur-2) var(--ease), border-color var(--dur-2) var(--ease); }
 .header-inner { height: var(--header-h); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1rem; }
 .header-logo { display: inline-flex; align-items: center; min-height: var(--tap); min-width: var(--tap); }
-.header-logo img { height: 2.5rem !important; width: auto; } /* ~180px wide: the untouched logo, scaled */
+.header-logo img { height: 1.6875rem !important; width: auto; } /* ~180px wide: the TAYOKI wordmark, scaled */
 .nav { display: flex; gap: 1.75rem; }
 .nav a { font-size: var(--fs-label); font-weight: 500; letter-spacing: var(--tracking-label); text-transform: uppercase; padding-block: 0.75rem; position: relative; }
 .nav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0.45rem; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform var(--dur-1) var(--ease); }
@@ -91,7 +91,7 @@
   .header-inner { grid-template-columns: auto 1fr auto; }
   .nav { display: none; }
   .header-logo { justify-self: center; }
-  .header-logo img { height: 1.75rem !important; } /* ~126px wide */
+  .header-logo img { height: 1.1875rem !important; } /* ~126px wide */
   .hide-sm { display: none !important; }
 }
 @media (min-width: 960px) { .show-sm { display: none !important; } }

@@ -1,7 +1,7 @@
 // Responsive image exports for the site (run: npm run images).
 // - Packshots (assets/products/clean/NN-*.png, 1440x1800) -> 480/768/1080/1440 in AVIF, WebP, JPEG
 // - Knit close-ups (NN-*-detail.jpg)                      -> 480 + native width in AVIF, WebP, JPEG
-// - Logo (assets/brand/logo-tayoki-junior.png)            -> proportional resizes only (PNG + WebP), nothing else changed
+// - Logo (assets/brand/logo-tayoki-junior.png)            -> proportional resizes only (PNG + WebP); cropped to the wordmark when LOGO_MODE = wordmark-only
 // - OG share image 1200x630 built from real packshots + the untouched logo
 // Writes public/images/** and src/data/image-meta.json (sizes + dominant colour for placeholders, no base64).
 import sharp from 'sharp';
@@ -41,27 +41,35 @@ for (const f of fs.readdirSync(clean).sort()) {
   else if (f.endsWith('.png')) await exportSet(path.join(clean, f), `${num}-pack`, [320, 480, 768, 1080, 1440]);
 }
 
-// Logo: proportional scaling only.
-const logo = path.join(root, 'assets/brand/logo-tayoki-junior.png');
+// Logo: proportional scaling only. LOGO_MODE (docs/brief/01-PROMPT.md):
+//   'original'      -> the supplied file as-is (TAYOKI + JUNIOR)
+//   'wordmark-only' -> the same file cropped to the TAYOKI wordmark (rows 0-253; rows 254-324
+//                      are fully transparent, JUNIOR starts at 325). Same pixels, nothing redrawn.
+const LOGO_MODE = 'wordmark-only';
+const logoSrc = path.join(root, 'assets/brand/logo-tayoki-junior.png');
+const srcMeta = await sharp(logoSrc).metadata();
+const logo = LOGO_MODE === 'wordmark-only'
+  ? await sharp(logoSrc).extract({ left: 0, top: 0, width: srcMeta.width, height: 254 }).png().toBuffer()
+  : logoSrc;
 for (const w of [240, 480, 960]) {
   await sharp(logo).resize({ width: w }).png({ compressionLevel: 9 }).toFile(path.join(out, 'brand', `logo-${w}.png`));
   await sharp(logo).resize({ width: w }).webp({ quality: 90, alphaQuality: 100 }).toFile(path.join(out, 'brand', `logo-${w}.webp`));
 }
 const lm = await sharp(logo).metadata();
-meta.logo = { w: lm.width, h: lm.height };
+meta.logo = { w: lm.width, h: lm.height, mode: LOGO_MODE };
 
 // OG image: ink background (logo reads at 5.4:1), three real packshots on bone plates.
 const OG_W = 1200, OG_H = 630;
 const plates = ['05', '07', '06'];
-const plateW = 300, plateH = 375, gap = 16;
+const plateW = 256, plateH = 320, gap = 16; // plates sit right of x=348 so the wordmark has its own space
 const comps = [];
 for (let i = 0; i < plates.length; i++) {
   const file = fs.readdirSync(clean).find((f) => f.startsWith(plates[i]) && f.endsWith('.png'));
   const buf = await sharp(path.join(clean, file)).resize(plateW, plateH).toBuffer();
   comps.push({ input: buf, left: OG_W - (plateW + gap) * (3 - i) - 40 + gap, top: Math.round((OG_H - plateH) / 2) });
 }
-const logoBuf = await sharp(logo).resize({ width: 360 }).toBuffer();
-comps.push({ input: logoBuf, left: 64, top: Math.round(OG_H / 2 - 40) });
+const logoBuf = await sharp(logo).resize({ width: 240 }).toBuffer();
+comps.push({ input: logoBuf, left: 64, top: Math.round(OG_H / 2 - (await sharp(logoBuf).metadata()).height / 2) });
 await sharp({ create: { width: OG_W, height: OG_H, channels: 3, background: '#121212' } })
   .composite(comps).jpeg({ quality: 86, mozjpeg: true }).toFile(path.join(out, 'og-image.jpg'));
 

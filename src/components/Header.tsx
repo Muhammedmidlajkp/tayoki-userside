@@ -71,7 +71,7 @@ export function Header() {
             </nav>
           </div>
           <Link href="/" className="header-logo" aria-label="TAYOKI home">
-            <Logo height={40} size={480} priority className="header-logo-img" />
+            <Logo height={27} size={480} priority className="header-logo-img" />
           </Link>
           <div className="header-tools -mr-3">
             <button type="button" className="icon-btn" aria-label="Search" aria-expanded={search} onClick={() => setSearch(true)}>

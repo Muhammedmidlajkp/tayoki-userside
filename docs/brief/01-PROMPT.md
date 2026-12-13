@@ -2,7 +2,7 @@
 
 > Owner settings — edit these two lines before you start:
 >
-> `LOGO_MODE = original`  ← keep the supplied logo file exactly as it is (includes the word "JUNIOR").
+> `LOGO_MODE = wordmark-only`  ← owner decision 13 Dec 2026: crop the supplied file so only "TAYOKI" shows. (`original` keeps it exactly as supplied, including "JUNIOR".)
 > Change to `wordmark-only` to crop the same file so only "TAYOKI" shows (same pixels, nothing redrawn).
 >
 > `DEPLOY_TARGET = github-pages`  ← site lives at https://muhammedmidlajkp.github.io/tayoki-userside/

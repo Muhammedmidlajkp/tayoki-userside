@@ -31,7 +31,7 @@ Search the code for `TODO_OWNER` to find each one.
 | # | Question | Notes |
 |---|---|---|
 | 14 | **"Weights in Grams"**: your label, your supplier, or a sub-line? | It appears on the garments themselves (neck labels on 10 of 11 photos, hang tags on 07/08/11, chest patches on 08 and 11). The site never uses the name in copy. If it's a supplier label, reshoot without it. |
-| 15 | **Logo "JUNIOR"**: keep (`LOGO_MODE = original`) or switch to `wordmark-only` (same file, cropped to "TAYOKI") | Currently original, as you set it. "Junior" reads as kids' clothing on a men's site. |
+| 15 | ~~**Logo "JUNIOR"**~~ **Done 13 Dec 2026:** switched to `wordmark-only` (same file, cropped to "TAYOKI"). To go back, set `LOGO_MODE` in `tools/images/build-images.mjs` and `docs/brief/01-PROMPT.md`, then run the image build. | Resolved. |
 | 16 | "Made with care in India": is it true? | Not shown anywhere until you confirm. |
 | 17 | Free-shipping threshold (₹999) and fee (₹99): keep? | `products.ts` → `STORE` |
 | 18 | Exchange conditions beyond "within 7 days of delivery" (e.g. unworn, tags on, who pays return shipping) | `src/app/exchanges/page.tsx`; nothing extra is claimed today |
