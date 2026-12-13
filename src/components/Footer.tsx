@@ -50,7 +50,7 @@ export function Footer() {
           <li className="pt-6 pb-2 pr-6 border-t border-[var(--line-inverse)]"><strong className="font-medium block mb-1">{STORE.exchanges}</strong><Link href="/exchanges/" className="muted underline underline-offset-4">How exchanges work</Link></li>
         </ul>
         <div className="footer-logo mt-16">
-          <Logo height={110} size={960} className="max-w-full [&_img]:!h-auto" />
+          <Logo height={75} size={960} className="max-w-full [&_img]:!h-auto" />
         </div>
         <div className="mt-10 flex flex-wrap justify-between gap-4 small muted">
           <p>© {new Date().getFullYear()} TAYOKI. Prices in Indian rupees.</p>

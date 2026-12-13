@@ -1,7 +1,7 @@
 import { asset } from '@/lib/format';
 
-// The supplied logo, untouched (LOGO_MODE = original): proportional scaling only.
-const RATIO = 1685 / 374;
+// The supplied logo cropped to the TAYOKI wordmark (LOGO_MODE = wordmark-only): same pixels, scaled proportionally.
+const RATIO = 1685 / 254;
 
 export function Logo({ height = 30, className, size = 480, priority = false }: { height?: number; className?: string; size?: 240 | 480 | 960; priority?: boolean }) {
   return (
